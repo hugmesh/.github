@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="mochi.svg" width="180" alt="Mochi, the HugMesh dragon: a fluffy lavender dragon with gold horns hugging an orb that holds the three dots of the HugMesh mark">
-  <br>
-  <sub>Mochi, the HugMesh dragon, by HugMesh contributors ·
-  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
-  <a href="MOCHI-LICENSE.txt">how to credit</a></sub>
-</p>
-
 # HugMesh Systems — Getting Started
 
 > **Who this is for:** anyone who wants to generate images, bring up a cluster,
